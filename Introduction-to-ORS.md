@@ -1,0 +1,1 @@
+> **Online Recruitment System is a one stop solution for job seekers and companies, where both the parties meet to succeed.**
